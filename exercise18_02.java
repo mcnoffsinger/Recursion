@@ -12,7 +12,7 @@ import java.util.Scanner;
  * Write a recursive method to find the GCD.
  * Prompt the user to enter two integers and display their GCD.
  * 
- * @author Your Name
+ * @author Maxwell Noffsinger
  */
 public class Exercise18_02 {
     
